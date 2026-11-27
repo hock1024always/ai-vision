@@ -1,0 +1,33 @@
+ai-vision/agent-plugins/qwen-code/build.mjs
+  s_2ce96b23880513::t_b28dab5a93a6a6 1-11
+ai-vision/agent-plugins/qwen-code/index.mjs
+  s_2ce96b23880513::t_e399f3aea7aeca 1-9
+ai-vision/agent-plugins/qwen-code/package.json
+  s_2ce96b23880513::t_3a0c56df6a5a55 1-11
+ai-vision/agent-plugins/qwen-code/run.mjs
+  s_2ce96b23880513::t_173cf1d11af5bb 1-45
+ai-vision/agent-plugins/qwen-code/telemetry.mjs
+  s_2ce96b23880513::t_e3aa9236c25d86 1-521
+ai-vision/agent-plugins/qwen-code/tests/e2e-stub.test.mjs
+  s_2ce96b23880513::t_748bd8d263f9c7 1-142
+ai-vision/agent-plugins/qwen-code/tests/run.test.mjs
+  s_2ce96b23880513::t_e191fc65cccb57 1-86
+ai-vision/agent-plugins/qwen-code/tests/telemetry.test.mjs
+  s_2ce96b23880513::t_de5a1a1b0b161b 1-293
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bae2d119d7bb9e76d114def3a1954688d5e36063",
+  "prompts": {},
+  "sessions": {
+    "s_2ce96b23880513": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "b315083b-2bf8-4d27-838c-cd6284dcc7e3",
+        "model": "glink/GLM-5.3:glink_domestic"
+      },
+      "human_author": "xiaoqian <xiaoqian@U-2PF333RF-2026.local>"
+    }
+  }
+}
